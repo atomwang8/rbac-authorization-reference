@@ -11,7 +11,19 @@ which covers authentication. This one covers authorization.
 **Stack:** Vue 3 + Vite frontend, Java 21 + Spring Boot 4 backend,
 Spring Security method authorization. [繁體中文說明](README.zh-TW.md)
 
+![Simulated IdP login](docs/images/login.png)
+
 ## Run it (demo profile, simulated IdP)
+
+One command with Docker:
+
+```bash
+docker compose --profile demo up --build   # http://localhost:8081
+```
+
+Screenshots and a five-minute guided tour: [docs/demo.md](docs/demo.md).
+
+Or run the two halves directly:
 
 ```bash
 # terminal 1 — backend on :8080

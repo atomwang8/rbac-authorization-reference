@@ -1,6 +1,14 @@
-# Keycloak IdP for the saml profile. Demo credentials — change them
-# for anything beyond a laptop. Setup steps: docs/saml-integration.md
+# Two independent demos:
+#   docker compose --profile demo up --build   # app (simulated IdP) on :8081
+#   docker compose up -d                       # Keycloak IdP on :8080 for the saml profile
+# Setup steps for real SAML: docs/saml-integration.md
 services:
+  app:
+    profiles: ["demo"]
+    build: .
+    ports:
+      - "8081:8080"
+
   keycloak:
     image: quay.io/keycloak/keycloak:26.0
     command: start-dev

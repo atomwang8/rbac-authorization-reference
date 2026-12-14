@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: rbac-authorization-reference
+  profiles:
+    # Out of the box this runs the simulated-IdP demo. Switch to the
+    # saml profile for a real IdP (docs/saml-integration.md).
+    default: demo
+
+# IdP group (SAML attribute value) -> application role.
+# The IdP owns group membership; the application owns what a role may do.
+# Unknown groups are ignored: an authenticated user with no mapped role
+# can do nothing (deny by default).
+rbac:
+  group-role-mapping:
+    idp-agent: AGENT
+    idp-underwriter: UNDERWRITER
+    idp-senior-underwriter: SENIOR_UNDERWRITER
+    idp-claims: CLAIMS_ADJUSTER
+    idp-auditor: COMPLIANCE_AUDITOR
+    idp-admin: ADMIN

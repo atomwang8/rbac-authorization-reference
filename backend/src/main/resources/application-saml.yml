@@ -1,0 +1,7 @@
+# Real SAML profile: --spring.profiles.active=saml
+# Point metadata-uri at your IdP. Keycloak example:
+#   http://localhost:8080/realms/rbac-demo/protocol/saml/descriptor
+rbac:
+  saml:
+    metadata-uri: ${SAML_METADATA_URI:http://localhost:8080/realms/rbac-demo/protocol/saml/descriptor}
+    entity-id: rbac-authorization-reference

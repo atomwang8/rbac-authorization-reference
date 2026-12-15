@@ -21,8 +21,8 @@ credentials for anything beyond a laptop demo.
    `idp-claims`, `idp-auditor`, `idp-admin`.
    These names must match `rbac.group-role-mapping` in
    `backend/src/main/resources/application.yml`.
-3. Users mirroring the demo directory (agent1, uw1, senior1, auditor1,
-   admin1, dual1), each joined to the matching group(s). Set a
+3. Users mirroring the demo directory (agent1, agent2, uw1, senior1,
+   claims1, auditor1, admin1, dual1), each joined to the matching group(s). Set a
    `branch` user attribute on each (TPE / KH / HQ).
 
 ## 3. Create the SAML client

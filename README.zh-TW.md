@@ -28,6 +28,8 @@ cd frontend && npm install && npm run dev  # 前端 :5173
 
 每列的 **Why?** 會顯示後端的可解釋決策理由。
 
+完整畫面截圖與 5 分鐘操作導覽請見 [`docs/demo.md`](docs/demo.md)。
+
 > Demo 模式用 `X-Demo-User` header 模擬 IdP，任何人都能冒充。
 > 僅供學習，禁止對外暴露。
 

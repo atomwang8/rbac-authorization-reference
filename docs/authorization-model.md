@@ -36,7 +36,11 @@ RBAC alone cannot express:
   even holding both roles. This is the rule pure RBAC structurally
   cannot state, because it relates the user to the resource's history.
 
-These are attribute-based (ABAC) rules. This project implements them in
+These are attribute-based (ABAC) rules. Note that data visibility scopes
+(`COMPLIANCE_AUDITOR` / `SENIOR_UNDERWRITER` = global, `UNDERWRITER` = branch,
+`AGENT` = own) are currently evaluated on principal roles inside
+`PolicyAuthorizationService`, while endpoint and action gates remain
+permission-driven. This project implements them in
 one service with explainable reasons rather than adopting a policy
 engine; `docs/learning-path.md` sketches the OPA/Cedar migration when
 rule count or multi-service sharing justifies it.
